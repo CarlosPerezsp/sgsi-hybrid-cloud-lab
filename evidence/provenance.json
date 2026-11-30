@@ -1,0 +1,12 @@
+{
+  "publication_date": "2026-11-30",
+  "historical_exercise": "sim01_20261126_193906",
+  "original_backup_script_sha256": "abacbfce3fba239624792d1243f834cc235cf0427637bd5cfa3d6e9a330f11c5",
+  "original_private_act_sha256": "0f0cd8401e814220095e86babb6071abfd76f8de5da5b28abd0917448217e3d4",
+  "public_images": {
+    "01-portal-inicial.jpg": "fda48a8f10bbe6c64bcced6b91cd3a0c03f79027f2a7b7447827afa30f70bf1b",
+    "02-respaldo-generacion.jpg": "6198bbcf2f77a0487a304c8f1fa426bccf9b338b2dee934e311c4b7c547e4ca8",
+    "04-portal-recuperado.jpg": "022f4ca2c8e7b741c6f0ae12edd16ae445618b2a7c67d571a3171ede80300583"
+  },
+  "adaptation": "Public backup client reads bucket and expected service account from JSON; exporter path generalized. Cloud exercise used original code."
+}
