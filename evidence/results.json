@@ -1,0 +1,13 @@
+{
+  "tipo": "SIM-01 manual",
+  "inicio_incidente_utc": "2026-11-26T19:48:45.016325+00:00",
+  "fin_utc": "2026-11-26T20:18:58.908362+00:00",
+  "duracion_integral_observada_segundos": 1813.892,
+  "rpo_cota_conservadora_segundos": 573.512,
+  "punto_temporal_usado": "2026-11-26T19:39:11.504183+00:00",
+  "limitacion": "Inicio del respaldo como cota conservadora; snapshot exacto no registrado. El tiempo incluye esperas manuales y capturas.",
+  "rto_objetivo_notas_segundos": 28800,
+  "rpo_objetivo_notas_segundos": 14400,
+  "rto_objetivo_cumplido": true,
+  "rpo_cota_dentro_objetivo": true
+}
