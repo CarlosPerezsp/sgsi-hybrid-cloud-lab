@@ -19,7 +19,7 @@ Proyecto académico aplicado de Carlos Pérez, con apoyo de Yancor en el entorno
 
 Las metas del proceso de consulta de notas eran RTO de 8 horas y RPO de 4 horas. Las mediciones quedaron dentro de esas metas **para este ensayo aislado**. El instante exacto del snapshot no se registró: el inicio del respaldo se usa como cota conservadora. Una copia diaria no garantiza un RPO continuo de cuatro horas.
 
-![Portal recuperado con datos ficticios](evidence/04-portal-recuperado.jpg)
+![Portal recuperado con datos ficticios](evidence/04-portal-recuperado.svg)
 
 ## Arquitectura
 
@@ -69,6 +69,8 @@ sh -n scripts/sgsi-export-academico.sh
 Estas comprobaciones usan la biblioteca estándar de Python y mocks: no necesitan credenciales ni acceden a GCP, SSH o PostgreSQL. La prueba real híbrida corresponde al acta histórica; no se presenta como una ejecución nueva desde este repositorio.
 
 La versión pública del programa parametriza el bucket y la identidad esperada en una configuración. No está instalada en el laboratorio original. Los archivos de `config/examples/` contienen valores que cada operador debe adaptar. El código del portal completo y el despliegue integral no forman parte de esta versión.
+
+Ver el [registro de validación local](docs/validation.md).
 
 ## Alcance y mejoras operativas
 
