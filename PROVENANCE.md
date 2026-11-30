@@ -8,7 +8,7 @@ Fuentes: acta SIM-01 del 26/11/2026, paquete de evidencia preservado y código d
 | Exportador | Ruta personal reemplazada por `/srv/sgsi-portal` |
 | Unidades systemd | Copiadas de la implementación de laboratorio |
 | Configuración | Ejemplos con placeholders; claves/endpoints reales excluidos |
-| Capturas seleccionadas | Sin edición; hashes propios conservados |
+| Capturas seleccionadas | JPEG originales embebidos en SVG; bytes/píxeles sin edición y hashes conservados |
 | Métricas y conexión | JSON originales sin modificación |
 | Comparaciones | Resumen nuevo calculado desde archivos de evidencia originales |
 | Documentación | Redacción pública nueva basada en el acta y las verificaciones registradas |
