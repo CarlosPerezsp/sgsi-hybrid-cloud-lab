@@ -1,0 +1,11 @@
+[Unit]
+Description=Respaldo diario SGSI a las 02:00 de Guatemala
+
+[Timer]
+OnCalendar=*-*-* 02:00:00 America/Guatemala
+Persistent=true
+AccuracySec=1min
+Unit=sgsi-backup.service
+
+[Install]
+WantedBy=timers.target
