@@ -1,0 +1,11 @@
+# Plantilla de la VM. Generar las claves localmente; no publicar la configuración real.
+[Interface]
+Address = 10.99.0.2/30
+ListenPort = 51820
+PrivateKey = <GENERATE_LOCALLY>
+
+[Peer]
+PublicKey = <PFSENSE_PUBLIC_KEY_VERIFIED_OUT_OF_BAND>
+AllowedIPs = 10.99.0.1/32, 192.168.50.10/32
+Endpoint = 198.51.100.20:51820
+PersistentKeepalive = 25
