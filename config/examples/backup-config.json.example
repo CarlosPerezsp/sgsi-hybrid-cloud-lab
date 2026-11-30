@@ -1,0 +1,8 @@
+{
+  "source_host": "192.168.50.10",
+  "source_address": "10.99.0.2",
+  "source_user": "sgsi-backup-export",
+  "bucket": "REPLACE_WITH_YOUR_BUCKET",
+  "service_account": "sgsi-respaldos@REPLACE_WITH_YOUR_PROJECT.iam.gserviceaccount.com",
+  "lab_end_date": "2026-12-05"
+}
